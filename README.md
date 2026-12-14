@@ -28,7 +28,7 @@ terraform {
   required_providers {
     pbs = {
       source  = "mcfitz2/pbs"
-      version = "~> 0.1"
+      version = ">= 0.2.2"
     }
   }
 }
